@@ -73,7 +73,7 @@ const useStore = create((set) => ({
         {
           name: 'Description',
           description: "The Barcelona Pavilion was designed by Ludwig Mies van der Rohe and Lilly Reich as the German Pavilion for the Barcelona International Exhibition, held on Montjuïc.",
-          image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/375px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg'
+          image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Barcelona_mies_v_d_rohe_pavillon_weltausstellung1999_03.jpg?width=640'
         },
         {
           name: 'The Building',
